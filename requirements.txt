@@ -1,7 +1,7 @@
-pandas
-numpy
-scikit-learn
-xgboost
-mlflow
-huggingface_hub
-joblib
+pandas==2.3.3
+numpy==2.0.2
+scikit-learn==1.6.1
+xgboost==2.1.4
+mlflow==3.1.4
+huggingface_hub==1.8.0
+joblib==1.5.3
