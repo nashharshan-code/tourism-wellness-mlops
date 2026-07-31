@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+mlflow.db
+mlruns/
+tourism_project/model_building/best_model.joblib
+.ipynb_checkpoints/
