@@ -35,7 +35,7 @@ from sklearn.preprocessing import OneHotEncoder
 from xgboost import XGBClassifier
 
 # TODO: replace with your own Hugging Face username/org
-HF_USERNAME = "nashharshan"
+HF_USERNAME = "Nashharshan"
 DATASET_REPO_ID = f"{HF_USERNAME}/tourism-wellness-dataset"
 MODEL_REPO_ID = f"{HF_USERNAME}/tourism-wellness-model"
 

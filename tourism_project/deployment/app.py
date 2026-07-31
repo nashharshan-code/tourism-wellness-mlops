@@ -10,7 +10,7 @@ import streamlit as st
 from huggingface_hub import hf_hub_download
 
 # TODO: replace with your own Hugging Face username/org
-HF_USERNAME = "nashharshan"
+HF_USERNAME = "Nashharshan"
 MODEL_REPO_ID = f"{HF_USERNAME}/tourism-wellness-model"
 
 

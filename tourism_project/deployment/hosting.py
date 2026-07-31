@@ -15,7 +15,7 @@ import tempfile
 from huggingface_hub import HfApi, create_repo
 
 # TODO: replace with your own Hugging Face username/org
-HF_USERNAME = "nashharshan"
+HF_USERNAME = "Nashharshan"
 SPACE_REPO_ID = f"{HF_USERNAME}/tourism-wellness-app"
 
 HF_TOKEN = os.environ.get("HF_TOKEN")

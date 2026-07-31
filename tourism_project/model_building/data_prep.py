@@ -16,7 +16,7 @@ from sklearn.model_selection import train_test_split
 from huggingface_hub import HfApi, hf_hub_download
 
 # TODO: replace with your own Hugging Face username/org
-HF_USERNAME = "nashharshan"
+HF_USERNAME = "Nashharshan"
 DATASET_REPO_ID = f"{HF_USERNAME}/tourism-wellness-dataset"
 
 HF_TOKEN = os.environ.get("HF_TOKEN")
